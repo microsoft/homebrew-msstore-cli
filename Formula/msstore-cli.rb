@@ -2,12 +2,12 @@ class MsstoreCli < Formula
     desc "Microsoft Store Command Line Tool"
     homepage "https://github.com/microsoft/msstore-cli"
     license "MIT"
-    version "0.4.3"
+    version "0.4.5"
     checksums = {
-      "osx-arm64" => "54e9ef96c09ba866d636e4c321000f66c717bcf892602aa016953b39a501026f",
-      "osx-x64" => "70ebeb5b24c47f85cb25273e03e7cf0131d071314be1418a8c6408729708e4d3",
-      "linux-arm64"  => "4c6ceebadb1921702486e694462e8dd0a797feb88caaea9429f8d1e32c1ffcb9",
-      "linux-x64"  => "5ec484e2d0eb5105d5fd0274a6c7a5a46177b0f4f8def105f3e90fcd6dfdef14"
+      "osx-arm64" => "99062bfefb55c92d1aa34ba64825acf5bf6ac66d3c5d28311c833c8df202dd09",
+      "osx-x64" => "daa4052dfaa4154dbb78a77fb6b50bab9cbd1976135493cc3ea440abab42a600",
+      "linux-arm64"  => "8bdb6d4622826b01fcf090f52a18f33fde14a2695cca518a4568cdef2dbb0553",
+      "linux-x64"  => "040802f89917671d93831e80a7ed955b2e4ed40272f52e5a2fb1aa14d1efdcb2"
     }
 
     os = OS.mac? ? "osx" : "linux"
